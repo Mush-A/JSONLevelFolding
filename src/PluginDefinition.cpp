@@ -60,6 +60,8 @@ void commandMenuInit()
     //            );
     setCommand(0, TEXT("Hello Notepad++"), hello, NULL, false);
     setCommand(1, TEXT("Hello (with dialog)"), helloDlg, NULL, false);
+    setCommand(2, TEXT("Collapse JSON Level 2"), collapseJsonLevel2, NULL, false);
+
 }
 
 //

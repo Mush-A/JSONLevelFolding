@@ -1,0 +1,16 @@
+# ninja log v6
+2	1126	7657949794595125	CMakeFiles/JSONLevelFolding.dir/src/NppPluginDemo.cpp.obj	5cf05a4e897d39aa
+5	1128	7657949794625041	CMakeFiles/JSONLevelFolding.dir/src/PluginDefinition.cpp.obj	18015124e25a814
+1129	1252	7657949807017635	bin/libJSONLevelFolding.dll	379e59708c105966
+1129	1252	7657949807017635	libJSONLevelFolding.dll.a	379e59708c105966
+2	199	7657965218116425	build.ninja	748282e14b0894b1
+6	1321	7657965218366434	CMakeFiles/JSONLevelFolding.dir/src/PluginDefinition.cpp.obj	18015124e25a814
+9	1321	7657965218396422	CMakeFiles/JSONLevelFolding.dir/src/JsonFolder.cpp.obj	18def6b0b8d0913d
+3	1322	7657965218346441	CMakeFiles/JSONLevelFolding.dir/src/NppPluginDemo.cpp.obj	5cf05a4e897d39aa
+5	1263	7657966473113784	CMakeFiles/JSONLevelFolding.dir/src/JsonFolder.cpp.obj	18def6b0b8d0913d
+1264	1348	7657966486477725	bin/libJSONLevelFolding.dll	6544d57402a4d6ec
+1264	1348	7657966486477725	libJSONLevelFolding.dll.a	6544d57402a4d6ec
+11	1633	7657977476870664	CMakeFiles/JSONLevelFolding.dir/src/NppPluginDemo.cpp.obj	5cf05a4e897d39aa
+16	1635	7657977476925807	CMakeFiles/JSONLevelFolding.dir/src/PluginDefinition.cpp.obj	18015124e25a814
+1635	1787	7657977494550171	bin/libJSONLevelFolding.dll	6544d57402a4d6ec
+1635	1787	7657977494550171	libJSONLevelFolding.dll.a	6544d57402a4d6ec
